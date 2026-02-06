@@ -1,5 +1,7 @@
 # krea-cli
 
+> **Disclaimer:** This is an unofficial, community-built CLI tool. It is not affiliated with, endorsed by, or maintained by Krea AI.
+
 CLI tool for [Krea AI](https://krea.ai) image/video generation and enhancement.
 
 ## Setup
